@@ -1,0 +1,1 @@
+{"max_len": 64, "label_map": {"0": "Negatif", "1": "Netral", "2": "Positif"}}
