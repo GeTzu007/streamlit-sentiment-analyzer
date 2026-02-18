@@ -94,30 +94,6 @@ Evaluation metrics used:
 
 The BiLSTM model demonstrated improved contextual understanding compared to standard LSTM.
 
----
-
-## 📂 Project Structure
-
-```
-streamlit-sentiment-analyzer/
-│
-├── app.py
-├── requirements.txt
-│
-├── model/
-│   ├── lstm_model.h5
-│   ├── bilstm_model.h5
-│   └── tokenizer.pkl
-│
-├── utils/
-│   ├── preprocessing.py
-│   ├── prediction.py
-│   └── model_loader.py
-│
-└── README.md
-```
-
----
 
 ## 🛠 Tech Stack
 
